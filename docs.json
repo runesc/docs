@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Velto",
   "colors": {
     "primary": "#16A34A",
     "light": "#39ECC1",
@@ -72,5 +72,6 @@
   "appearance": {
     "default": "dark",
     "strict": true
-  }
+  },
+  "description": "Velto is a Python framework for building native desktop and mobile applications using HTML-inspired markup and a component-based architecture. It combines a markup parser and native UI reconciler, with the Qyro Engine runtime and Cinnamon layout engine to deliver a consistent development experience across Qt, Kivy, and Tk backends.\n\nUnlike web-based frameworks, Velto does not rely on a browser, WebView, or DOM. Instead, it translates its markup into native UI components, enabling developers to build cross-platform applications with Python while maintaining native rendering and performance."
 }
